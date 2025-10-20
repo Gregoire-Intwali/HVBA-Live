@@ -217,7 +217,7 @@ export function CaseTable({
             {user?.role === 'justitie' && (
               <>
                 <TableHead>Acties</TableHead>
-                <TableHead>Aanwezigen</TableHead>
+                
               </>
             )}
           </TableRow>
@@ -258,7 +258,7 @@ export function CaseTable({
                             size="sm"
                             onClick={() => handleSubscribe(caseItem.id, subscribed)}
                           >
-                            {subscribed ? "Uitschrijven" : "Inschrijven"}
+                            {subscribed ? "Uitschrijven" : "Abonneren"}
                           </Button>
                         </TooltipTrigger>
                         <TooltipContent>
@@ -289,11 +289,12 @@ export function CaseTable({
                               onClick={() => onToggleComplete?.(caseItem.id)}
                               className={
                                 complete
-                                  ? "bg-white text-[hsl(var(--status-volledig))] hover:bg-white/90 border border-[hsl(var(--status-volledig))]"
+                                  ? "bg-white text-[hsl(var(--status-volledig))] hover:bg-white/90 border border-[hsl(var(--status-volledig))] "
                                   : "bg-[hsl(var(--status-volledig))] text-white hover:bg-[hsl(var(--status-volledig))]/90"
                               }
                             >
                               <CheckCircle className="h-4 w-4" />
+                              Volledig
                             </Button>
                           </TooltipTrigger>
                           <TooltipContent>
@@ -317,6 +318,7 @@ export function CaseTable({
                             className="bg-[hsl(var(--status-start))] text-white hover:bg-[hsl(var(--status-start))]/90"
                           >
                             <Play className="h-4 w-4" />
+                            Start
                           </Button>
                         )}
 
@@ -327,6 +329,7 @@ export function CaseTable({
                             className="bg-[hsl(var(--status-stop))] text-white hover:bg-[hsl(var(--status-stop))]/90"
                           >
                             <Square className="h-4 w-4" />
+                            Stop
                           </Button>
                         )}
 
@@ -337,6 +340,7 @@ export function CaseTable({
                             onClick={() => onResetCase?.(caseItem.id)}
                           >
                             <RotateCcw className="h-4 w-4" />
+                            Herstart
                           </Button>
                         )}
                       </div>
@@ -350,15 +354,15 @@ export function CaseTable({
                       <Tooltip>
                         <TooltipTrigger asChild>
                           <Button
-                            variant="outline"
+                            variant="ghost"
                             size="sm"
-                            className="w-full"
+                            
                           >
-                            <Users className="h-4 w-4 mr-1" />
+                            <Users className="h-4 w-3 mr-1" />
                             {caseItem.subscribedLawyers.length}
                           </Button>
                         </TooltipTrigger>
-                        <TooltipContent>
+                        <TooltipContent >
                           <div className="space-y-1">
                             <p className="font-semibold">Abonnees ({caseItem.subscribedLawyers.length})</p>
                             {caseItem.subscribedLawyers.length === 0 ? (

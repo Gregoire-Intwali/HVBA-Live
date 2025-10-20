@@ -91,6 +91,7 @@ export default function Profile() {
         </Card>
 
         {/* Name Update */}
+        
         <Card>
           <CardHeader>
             <CardTitle className="flex items-center gap-2">
@@ -120,9 +121,7 @@ export default function Profile() {
                   placeholder="Achternaam"
                 />
               </div>
-              <Button type="submit" className="w-full" variant="judicial">
-                Bijwerken
-              </Button>
+              
             </form>
           </CardContent>
         </Card>
@@ -147,9 +146,7 @@ export default function Profile() {
                   placeholder="uwmail@rechtbank.nl"
                 />
               </div>
-              <Button type="submit" className="w-full" variant="judicial">
-                Bijwerken
-              </Button>
+              
             </form>
           </CardContent>
         </Card>
@@ -194,13 +191,17 @@ export default function Profile() {
                   placeholder="Bevestig nieuw wachtwoord"
                 />
               </div>
-              <Button type="submit" className="w-full" variant="judicial">
-                Wachtwoord bijwerken
-              </Button>
+             
             </form>
+            
           </CardContent>
+          
+              
         </Card>
 
+          <Button type="submit" className="w-full" variant="judicial">
+                Bijwerken
+              </Button>
         {/* Notification Preference (only for lawyers) */}
         {user?.role === 'gebruiker' && (
           <Card>

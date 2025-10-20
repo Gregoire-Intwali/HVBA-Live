@@ -9,7 +9,7 @@ export const mockCases: Case[] = [
     date: '2024-01-15',
     hour: '09:00',
     settlementCode: '747§2 al.3 Ger.W.',
-    status: 'scheduled',
+    status: 'completed',
     judgeId: '2',
     subscribedLawyers: ['3'],
     createdAt: '2024-01-01'
@@ -48,7 +48,7 @@ export const mockCases: Case[] = [
     date: '2024-01-15',
     hour: '16:30',
     settlementCode: '310§1 Sw.',
-    status: 'scheduled',
+    status: 'volledig',
     judgeId: '2',
     subscribedLawyers: [],
     createdAt: '2024-01-01'

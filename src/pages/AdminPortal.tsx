@@ -469,7 +469,7 @@ export default function AdminPortal() {
                     htmlFor="notify-start" 
                     className="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 cursor-pointer"
                   >
-                    Notificatie bij het indrukken van start van zaak
+                    Bij het starten van een zaak
                   </Label>
                 </div>
                 
@@ -489,7 +489,7 @@ export default function AdminPortal() {
                     htmlFor="notify-volledig" 
                     className="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 cursor-pointer"
                   >
-                    Notificatie bij het indrukken van volledig
+                    Wanneer een zaak als volledig wordt aangeduid
                   </Label>
                 </div>
                 
@@ -509,7 +509,7 @@ export default function AdminPortal() {
                     htmlFor="notify-restart" 
                     className="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70 cursor-pointer"
                   >
-                    Notificatie bij herstarten van een zaak
+                    Bij het herstarten van een zaak
                   </Label>
                 </div>
               </CardContent>
@@ -522,11 +522,7 @@ export default function AdminPortal() {
                     <strong>Let op:</strong> Deze instellingen bepalen wanneer gebruikers automatisch notificaties ontvangen 
                     voor zaken waar zij zich voor hebben ingeschreven.
                   </p>
-                  <ul className="list-disc list-inside space-y-1 ml-2">
-                    <li>Start van zaak: Notificatie wanneer een rechter een zaak start</li>
-                    <li>Volledig: Notificatie wanneer een rechter een zaak als volledig markeert</li>
-                    <li>Herstart: Notificatie wanneer een rechter een voltooide zaak herstart</li>
-                  </ul>
+                  
                 </div>
               </CardContent>
             </Card>

@@ -29,7 +29,7 @@ export function MobileLayout({ children, title }: MobileLayoutProps) {
         <div className="flex items-center justify-between p-3 sm:p-4">
           <div className="flex items-center space-x-2 sm:space-x-3">
             <Logo size="sm" />
-            <h1 className="text-base sm:text-lg font-bold text-primary truncate">{title}</h1>
+            <h1 className="mt-4 text-base sm:text-lg font-bold text-primary truncate ">{title}</h1>
           </div>
           
           <DropdownMenu>

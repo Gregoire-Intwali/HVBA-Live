@@ -63,10 +63,11 @@ export default function Register() {
     <div className="min-h-screen bg-gradient-to-br from-secondary via-primary/10 to-background flex items-center justify-center p-4">
       <Card className="w-full max-w-md shadow-judicial">
         <CardHeader className="text-center space-y-4">
-          <div className="flex justify-center">
+          <div className="flex flex-col items-center justify-center">
             <Logo size="lg" />
+            <h1 className="text-2xl font-bold underline">HVBA Live</h1>
           </div>
-          <CardTitle className="text-2xl font-bold text-primary">Account aanmaken</CardTitle>
+          <CardTitle className="text-lg sm:text-xl font-bold">Account aanmaken</CardTitle>
         </CardHeader>
         <CardContent>
           <form onSubmit={handleSubmit} className="space-y-4">
