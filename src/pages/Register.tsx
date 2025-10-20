@@ -67,7 +67,7 @@ export default function Register() {
             <Logo size="lg" />
             <h1 className="text-2xl font-bold underline">HVBA Live</h1>
           </div>
-          <CardTitle className="text-lg sm:text-xl font-bold">Account aanmaken</CardTitle>
+          <CardTitle className="text-lg sm:text-xl font-bold text-primary">Account aanmaken</CardTitle>
         </CardHeader>
         <CardContent>
           <form onSubmit={handleSubmit} className="space-y-4">

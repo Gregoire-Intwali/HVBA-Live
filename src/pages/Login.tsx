@@ -39,7 +39,7 @@ export default function Login() {
             <h1 className="text-2xl font-bold underline">HVBA Live</h1>
           </div>
           
-          <h2 className="text-lg sm:text-xl font-bold">Inloggen</h2>
+          <h2 className="text-lg sm:text-xl font-bold text-primary">Inloggen</h2>
         </CardHeader>
         <CardContent>
           <form onSubmit={handleSubmit} className="space-y-4">
